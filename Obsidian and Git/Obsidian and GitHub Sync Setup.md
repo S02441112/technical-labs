@@ -62,6 +62,6 @@
 3. Verify that your latest vault changes appear in the repository.
 
 ### Auto sync with GitHub Repository
-1. Ctrl + , 
+1. Open the settings using `Ctrl + ,`
 2. Navigate to **Community Plugins > Git > Automatic**
-3. Auto Commit
+3. Auto commit-and-sync interval (minutes)
