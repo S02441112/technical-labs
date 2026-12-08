@@ -60,3 +60,6 @@
 1. Navigate to your GitHub repository.
 2. Refresh the repository page.
 3. Verify that your latest vault changes appear in the repository.
+
+### Auto sync with GitHub Repository
+1. Ctrl + , 
