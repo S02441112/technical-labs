@@ -63,3 +63,5 @@
 
 ### Auto sync with GitHub Repository
 1. Ctrl + , 
+2. Navigate to **Community Plugins > Git > Automatic**
+3. Auto Commit
