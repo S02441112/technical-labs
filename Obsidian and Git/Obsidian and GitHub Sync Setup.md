@@ -1,6 +1,5 @@
 ## Prerequisites
 - [GitHub](https://github.com/signup) account
-- GitHub repository for the Obsidian vault
 - [Obsidian](https://obsidian.md/download) desktop application 
 - [Git](https://git-scm.com/install/) installed on system
 ## GitHub Repository Setup
@@ -39,15 +38,15 @@
 2. Search for and select **Git: Clone an existing remote repo**.
 3. Enter the remote repository URL using the following format:
     `https://YOUR_USERNAME@github.com/YOUR_USERNAME/REPOSITORY_NAME.git`
-    Authenticate when prompted using your GitHub credentials and PAT, if requested.
-4. Select the directory where the repository should be cloned.
+4. Authenticate when prompted using your GitHub credentials and PAT, if requested.
+5. Select the directory where the repository should be cloned.
     - This directory will become the local Git repository.
-    - Your Obsidian vault should use this directory.
-5. When prompted for the clone depth, leave the field empty and press `Enter`.
-6. **Restart Obsidian** if necessary to load the cloned repository as your vault.
+    - Select the cloned repository directory as your Obsidian vault.
+	- Do not create another vault inside the cloned repository directory.
+6. When prompted for the clone depth, leave the field empty and press `Enter`.
+7. **Restart Obsidian** if necessary to load the cloned repository as your vault.
 ## Synchronize Obsidian Changes with GitHub
 ### Commit and Sync
-
 1. Make changes to your Obsidian vault.
 2. Open the Command Palette using `Ctrl + P`.
 3. Search for and select **Git: Commit-and-sync**.
@@ -56,14 +55,13 @@
     - Create a Git commit.
     - Synchronize changes with the remote GitHub repository.
 ### Verify Synchronization
-
 1. Navigate to your GitHub repository.
 2. Refresh the repository page.
 3. Verify that your latest vault changes appear in the repository.
-
 ### Auto sync with GitHub Repository
-1. Open the settings using `Ctrl + ,`
+1.  Open **Settings** (gear icon).
 2. Navigate to **Community Plugins > Git > Automatic**
 3. Configure Auto commit-and-sync:
-	- Interval (minutes): 1 
-4. 
+	- Interval (minutes): 5
+4. Navigate to **Sync > Pull**
+5. Toggle **Pull on Startup**
