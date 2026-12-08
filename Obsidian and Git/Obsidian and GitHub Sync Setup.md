@@ -64,4 +64,6 @@
 ### Auto sync with GitHub Repository
 1. Open the settings using `Ctrl + ,`
 2. Navigate to **Community Plugins > Git > Automatic**
-3. Auto commit-and-sync interval (minutes)
+3. Configure Auto commit-and-sync:
+	- Interval (minutes): 1 
+4. 
