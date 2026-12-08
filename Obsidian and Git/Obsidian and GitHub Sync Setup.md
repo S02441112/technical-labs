@@ -59,9 +59,9 @@
 2. Refresh the repository page.
 3. Verify that your latest vault changes appear in the repository.
 ### Auto sync with GitHub Repository
-1.  Open **Settings** (gear icon).
-2. Navigate to **Community Plugins > Git > Automatic**
-3. Configure Auto commit-and-sync:
-	- Interval (minutes): 5
-4. Navigate to **Sync > Pull**
-5. Toggle **Pull on Startup**
+1. Open **Settings** (gear icon).
+2. Navigate to **Community Plugins > Git > Automatic**.
+3. Configure the following:
+   - **Auto commit-and-sync interval:** 5 minutes.
+4. Navigate to **Community Plugins > Git > Sync**.
+5. Enable **Pull on Startup**.
