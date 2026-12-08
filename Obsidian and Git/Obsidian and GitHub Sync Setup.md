@@ -26,4 +26,5 @@
 	4. **Restart Obsidian**
 3. Saving Obsidian vault to GitHub
 	- Ctrl + P "Git: Commit-and-sync"
+		- This will add any new and changed files inside the repository directory.
 
